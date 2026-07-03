@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rate Limiter Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Token Bucket Rate Limiter</h1>
+
+    <button id="sendBtn">
+        Send Request
+    </button>
+
+    <div class="card">
+
+        <h3>Status</h3>
+
+        <p id="status">
+            Waiting...
+        </p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Remaining Tokens</h3>
+
+        <p id="tokens">
+            -
+        </p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>History</h3>
+
+        <ul id="history">
+
+        </ul>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
